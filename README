@@ -1,0 +1,25 @@
+Dokumentasi Program
+
+Program ini dibuat untuk mengelola data pesanan pelanggan dengan pendekatan Object-Oriented Programming (OOP).
+
+Konsep utamanya:
+
+Setiap pesanan direpresentasikan sebagai object dari class Order.
+
+Semua pesanan dikelola oleh class OrderProcessor.
+
+Prinsip OOP yang digunakan:
+
+Encapsulation -> Method calculate_total_revenue() hanya bisa diakses lewat Class OrderProcessor tidak bisa diakses langsung 
+Reusability -> Class Order bisa digunakan di sistem lain
+
+Cara menguji program:
+
+- buat file main.py
+tambahkan pesanan baru
+contoh: 
+    order4 = Order("ORD001", "Bagus Nugroho", "2025-10-20", 250000)
+    processor.add_order(order4)
+
+- jalankan di terminal
+python main.py
